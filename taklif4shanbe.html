@@ -1,0 +1,191 @@
+   <!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <nav>
+      <menu>
+        <div class="r">
+          <input type="search " placeholder="search..." />
+          <input type="submit" />
+        </div>
+        <div class="c">
+          <ul>
+            <li><a href="#">ورود</a></li>
+            <li><a href="#">خانه</a></li>
+            <li><a href="#">حساب</a></li>
+          </ul>
+        </div>
+        <div class="l"><img src="./img/Untitled.png" height=77" alt=""></div>
+      </menu>
+    </nav>
+
+    <main>
+      <div class="container">
+        <div class="row row1">
+    <div class="child"><div class="kodak"> موز </div>
+            <div class="kodak"> |<img src="./img/banana-1-1.webp" height="138" ></div>
+            <div class="kodak" id="ali"> <a href="#">بزن روم</a></div></div>
+    <div class="child"><div class="kodak"> سیب </div>
+            <div class="kodak"><img src="./img/مصرف-سیب.webp" height="143"> </div>
+            <div class="kodak" id="ali"> <a href="#">بزن روم</a></div></div>
+
+
+
+</div>
+
+    </div>
+        <div class="batman"> <div class="child"><div class="kodak"> گلابی </div>
+            <div class="kodak"> <img src="./img/pears-1.webp" height="140"></div>
+            <div class="kodak" id="ali"> <a href="#">بزن روم</a></div></div>
+    <div class="child"><div class="kodak"> انگور </div>
+            <div class="kodak"> <img src="img/angor.jpg" height="145"></div>
+            <div class="kodak" id="ali"> <a href="#">بزن روم</a></div></div>
+</div>
+    </main>
+
+    <footer>
+      <div class="enavr">
+        <ul>
+          <li>1</li>
+        </ul>
+      </div>
+      <div class="vasat">
+        <ul>
+          <li>2</li>
+          <li>3</li>
+        </ul>
+      </div>
+      <div class="onvar">
+        <ul>
+          <li>4</li>
+          <li>5</li>
+          <li>6</li>
+        </ul>
+      </div>
+    </footer>
+
+    <style>
+   
+
+   .batman{
+     height: 100%;
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        gap: 15px;
+        padding-bottom: 80px;
+   }
+   
+   #ali{
+      height: 25%;
+      margin-top: 45px;
+    }
+      .kodak{
+/* background-color: aqua; */
+width: 100%;
+height: 33%;
+padding: 13px;
+font-size: 23px;
+      }
+  .child {
+        background-color: rgb(242, 242, 242);
+        width: 50%;
+        padding: 13px;
+        border-radius: 13px;
+        box-shadow: 5px 5px 15px 1px #000000;
+        flex-direction: column;
+        display: flex;
+        height: 40vh;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        /* background-color: brown; */
+      }
+    
+
+      footer {
+        background-color: rgb(54, 54, 54);
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        padding: 13px;
+        color: rgb(183, 183, 183);
+      }
+
+      main {
+        display: flex;
+        flex-direction: column;
+        /* background-color: brown; */
+        height: 100vh;
+        width: 90%;
+        padding-top: 20px;
+        padding-bottom: 30px;
+      }
+      .container {
+        /* background-color: blueviolet; */
+        height: 100%;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+      .row {
+        gap: 15px;
+        /* background-color: rgb(65, 2, 27); */
+        height: 30%;
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+      }
+    
+
+
+      nav {
+        width: 100%;
+        height: 80px;
+      }
+      menu {
+        background-color: black;
+        display: flex;
+        justify-content: space-around;
+        width: 100%;
+        height: 100%;
+      }
+      menu ul {
+        display: flex;
+        padding: 21px;
+      }
+      menu li {
+        width: 65px;
+         list-style: none;
+      }
+      menu a {
+        outline: none;
+        color: whitesmoke;
+        padding: 17px;
+      }
+      menu a:hover {
+        background-color: whitesmoke;
+        color: black;
+        /* padding: 17px; */
+        border-radius: 13px;
+      }
+      .r {
+        padding: 23px;
+      }
+
+    </style>
+  </body>
+</html>
